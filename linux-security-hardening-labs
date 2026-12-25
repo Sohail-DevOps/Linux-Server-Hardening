@@ -1,0 +1,26 @@
+linux-security-hardening-labs/
+│
+├── README.md
+│
+├── 01-linux-troubleshooting/
+│   ├── commands.sh
+│   ├── problem.md
+│   └── screenshots/
+│
+├── 02-system-hardening/
+│   ├── ssh-hardening.md
+│   ├── firewall-configuration.sh
+│   └── screenshots/
+│
+├── 03-backup-and-recovery/
+│   ├── backup.sh
+│   ├── restore.sh
+│   └── screenshots/
+│
+├── 04-security-auditing/
+│   ├── lynis-audit.md
+│   ├── port-audit.sh
+│   └── reports/
+│
+└── reports/
+    └── final-security-report.md
